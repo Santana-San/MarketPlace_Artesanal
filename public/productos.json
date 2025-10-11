@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Bolso artesanal",
+    "price": 120000,
+    "image": "/assets/bolso.jpg",
+    "category": "Bolsos"
+  },
+  {
+    "id": 2,
+    "title": "Collar artesanal",
+    "price": 45000,
+    "image": "/assets/collar.jpg",
+    "category": "Joyería"
+  },
+  {
+    "id": 3,
+    "title": "Taza pintada",
+    "price": 35000,
+    "image": "/assets/taza.jpg",
+    "category": "Decoración"
+  }
+]
